@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Frostbite Ridge — a winter survival game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1c33; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; image-rendering: auto; background: #eef4f8; }
+  #help { color: #cfe3f2; font-size: 13px; text-align: center; padding: 6px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">FROSTBITE RIDGE — survive 7 days on the ridge, then light the SIGNAL FIRE on the summit cairn. WASD move · E gather · F build · C craft · Space swing · R eat hare · P pause</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

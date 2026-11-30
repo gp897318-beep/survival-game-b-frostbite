@@ -1,0 +1,1 @@
+{"description":"Frostbite Ridge — a 2D alpine winter survival game: gather, craft, build, outlast 7 days and light the signal fire.","engines":{"node":">=22.18"},"license":"MIT","name":"survival-game-b-frostbite","private":true,"scripts":{"handin":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
